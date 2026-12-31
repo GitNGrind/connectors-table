@@ -27,6 +27,15 @@ export default function Home() {
 					<Link to="/spotlight" className="hover:text-amber-400">
 						Spotlights
 					</Link>
+					<Link to="/services" className="hover:text-amber-400">
+						Services
+					</Link>
+					<Link
+						to="/intake"
+						className="rounded-full bg-amber-400 px-4 py-2 text-neutral-950 transition hover:bg-amber-300"
+					>
+						Get started
+					</Link>
 				</nav>
 			</header>
 
@@ -54,6 +63,12 @@ export default function Home() {
 						className="rounded-full border border-neutral-700 px-6 py-3 font-semibold transition hover:border-neutral-500"
 					>
 						Artist spotlights
+					</Link>
+					<Link
+						to="/services"
+						className="rounded-full border border-neutral-700 px-6 py-3 font-semibold transition hover:border-neutral-500"
+					>
+						See services & pricing
 					</Link>
 				</div>
 			</section>
