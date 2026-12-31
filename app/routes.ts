@@ -5,4 +5,5 @@ export default [
 	route("blog", "routes/blog.tsx"),
 	route("blog/:slug", "routes/article.tsx"),
 	route("spotlight", "routes/spotlight.tsx"),
+	route("services", "routes/services.tsx"),
 ] satisfies RouteConfig;
