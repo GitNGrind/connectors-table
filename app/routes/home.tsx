@@ -30,6 +30,9 @@ export default function Home() {
 					<Link to="/services" className="hover:text-amber-400">
 						Services
 					</Link>
+					<Link to="/about" className="hover:text-amber-400">
+						Our Story
+					</Link>
 					<Link
 						to="/intake"
 						className="rounded-full bg-amber-400 px-4 py-2 text-neutral-950 transition hover:bg-amber-300"
