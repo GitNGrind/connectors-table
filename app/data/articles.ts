@@ -14,7 +14,7 @@ export const articles: Article[] = [
 		title: "Welcome to The Connector's Table",
 		category: "The Platform",
 		excerpt:
-			"Artists hate marketing themselves. Venues hate empty rooms. We built the table where both problems get solved.",
+			"Artists should be making music, not chasing algorithms. We built the table where the marketing gets handled.",
 		date: "December 30, 2026",
 		readTime: "3 min read",
 		body: [
@@ -51,7 +51,7 @@ export const articles: Article[] = [
 			"Some artists wait to be discovered. Shyeir Rashaad builds the room, fills it, and then performs in it.",
 			"With tracks like \"8PM,\" \"C250 Solo,\" and \"Third Eye Vibrations\" picking up listeners from Kansas City to Orlando, Rashaad's music travels — but his real instrument is connection. He partners with creators across the community to host events that bring the right people into the same room.",
 			"Now he's turning that gift into infrastructure: The Connector's Table, a marketing and placement platform for artists who would rather make music than market themselves.",
-			"\"I hate marketing too,\" he says. \"So I built a machine that does it. You send the product, we push it where it needs to be.\"",
+			"\"Artists should focus on the music,\" he says. \"So I built a machine that handles the marketing. You send the product, we push it where it needs to be.\"",
 		],
 	},
 ];
